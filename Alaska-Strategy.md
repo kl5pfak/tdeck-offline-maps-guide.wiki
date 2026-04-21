@@ -1,5 +1,4 @@
 <section class="card section">
-  <div class="kicker">Alaska strategy</div>
   <h2 class="section-title">Layered Alaska Map Build</h2>
   <p>
     This page describes the recommended map build strategy for Alaska.
